@@ -5,7 +5,7 @@ Based in Miyako Island 🌊✨
 ---
 
 ### 🌿 About Cosmic Wellness
-日常的にソーラーシステムの教養をたのしく嗜み、自分自身との対話を日常にすることで、心の健康バランスを整える「心のための薬局」です。
+日常的にソーラーシステムの教養をたのしく嗜み、自分自身との対話を日常にすることで、心の健康バランスを整える心のための薬局です。
 
 - **Official Website:** [ASTRO APOTHECARY](https://astro-apothecary.com)
 - **Themes:** Solar System / Astrology / Ki-gaku / Calligraphy / Journaling / Soundscape / Party / Boat Retreat / 
