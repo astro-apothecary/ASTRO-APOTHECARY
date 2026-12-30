@@ -1,21 +1,5 @@
-# ASTRO APOTHECARY | 星の薬局 💫
-**Reconnect with yourself. Through the cosmos and nature.**  
-Based in Miyako Island 🌊✨
-
----
-
-### 🌿 About Cosmic Wellness
-日常的にソーラーシステムの教養をたのしく嗜み、自分自身との対話を日常にすることで、心の健康バランスを整える心のための薬局です。
-
-- **Official Website:** [ASTRO APOTHECARY](https://astro-apothecary.com)
-- **Themes:** Solar System / Astrology / Ki-gaku / Calligraphy / Journaling / Soundscape / Party / Boat Retreat / 
-- **2027 Project:** Miyako Island Night Sky Archive with Seestar 🔭
-
-### 🧪 What I'm experimenting here
-この場所は、星や自然の視点を取り入れた小さなデジタル処方箋や、思考の実験室（星道研究室）として育てていきます。
-
 <!-- ヘッダー波アニメーション -->
-<img src="https://vercel.app" width="100%"/>
+<img src="https://vercel.app" width="100%" />
 
 <!-- 動くタイトル -->
 <div align="center">
@@ -26,10 +10,10 @@ Based in Miyako Island 🌊✨
   <!-- バッジボタン -->
   <p>
     <a href="https://astro-apothecary.com">
-      <img src="https://shields.io" />
+      <img src="https://shields.io" alt="Official Site" />
     </a>
     <a href="https://astro-apothecary.com">
-      <img src="https://shields.io" />
+      <img src="https://shields.io" alt="Cosmic Wellness" />
     </a>
   </p>
 </div>
@@ -37,7 +21,9 @@ Based in Miyako Island 🌊✨
 <br>
 
 ### 💫 About Cosmic Wellness
-日常的にソーラーシステムの教養をたのしく嗜み、自分自身との対話を日常にすることで、心のエネルギーを整える**「心のための薬局」**です。
+日常的にソーラーシステムの教養をたのしく嗜み、自分自身との対話を日常にすることで、心のエネルギー（50%〜100%）を整える**「心のための薬局」**です。
+
+- **Themes:** Solar System / Astrology / Ki-gaku / Calligraphy / Journaling / Soundscape / Party & Ceremony / Boat Retreat
 
 <table>
   <tr>
@@ -54,6 +40,7 @@ Based in Miyako Island 🌊✨
       <h4 align="center">02 | LEARN</h4>
       <p align="center"><b>自然のリズムを学ぶ</b></p>
       <ul>
+        <li>Solar System Literacy</li>
         <li>はじめてのホロスコープ</li>
         <li>はじめての気学</li>
         <li>星道研究室 (SEIDO Lab)</li>
@@ -64,6 +51,7 @@ Based in Miyako Island 🌊✨
       <p align="center"><b>感覚をひらく</b></p>
       <ul>
         <li>Boat & Star Retreat</li>
+        <li>Party & Ceremony</li>
         <li>Calligraphy / Journaling</li>
         <li>Soundscape</li>
       </ul>
@@ -78,4 +66,4 @@ Based in Miyako Island 🌊✨
 - **Mission:** 宮古島の夜空・星雲の観測記録と、心の処方箋のデジタルアーカイブ化
 
 <!-- フッター波アニメーション -->
-<img src="https://vercel.app" width="100%"/>
+<img src="https://vercel.app" width="100%" />
