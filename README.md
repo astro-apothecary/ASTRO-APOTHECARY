@@ -1,29 +1,25 @@
-<!-- ヘッダー波アニメーション -->
-<img src="https://vercel.app" width="100%" />
-
-<!-- 動くタイトル -->
 <div align="center">
-  <img src="https://demolab.com." alt="Typing SVG" />
-  
-  <p><i>"Play on Earth, Converse with Your Soul."</i><br>Based in Miyako Island 🌊✨</p>
-
-  <!-- バッジボタン -->
-  <p>
-    <a href="https://astro-apothecary.com">
-      <img src="https://shields.io" alt="Official Site" />
-    </a>
-    <a href="https://astro-apothecary.com">
-      <img src="https://shields.io" alt="Cosmic Wellness" />
-    </a>
-  </p>
+  <img src="https://squarespace-cdn.com" width="100%" alt="ASTRO APOTHECARY" />
 </div>
 
 <br>
 
-### 💫 About Cosmic Wellness
-日常的にソーラーシステムの教養をたのしく嗜み、自分自身との対話を日常にすることで、心のエネルギー（50%〜100%）を整える**「心のための薬局」**です。
+# ASTRO APOTHECARY | 星心の薬局 💫
+**Reconnect with yourself. Through the cosmos and nature.**  
+Based in Miyako Island 🌊✨
 
+---
+
+### 🌿 About Cosmic Wellness
+日常的にソーラーシステムの教養をたのしく嗜み、自分自身との対話を日常にすることで、心の健康バランスを整える「心のための薬局」です。
+
+- **Official Website:** [ASTRO APOTHECARY](https://www.astro-apothecary.com)
 - **Themes:** Solar System / Astrology / Ki-gaku / Calligraphy / Journaling / Soundscape / Party & Ceremony / Boat Retreat
+- **2027 Project:** Miyako Island Night Sky Archive with Seestar 🔭
+
+---
+
+### 🧭 Three Gateways
 
 <table>
   <tr>
@@ -59,11 +55,7 @@
   </tr>
 </table>
 
-<br>
+---
 
-### 🔭 2027 Cosmic Archive Project
-- **Equipment:** Smart Telescope **Seestar** & Night Sky Camera
-- **Mission:** 宮古島の夜空・星雲の観測記録と、心の処方箋のデジタルアーカイブ化
-
-<!-- フッター波アニメーション -->
-<img src="https://vercel.app" width="100%" />
+### 🧪 What I'm experimenting here
+この場所は、星や自然の視点を取り入れた小さなデジタル処方箋や、思考の実験室（星道研究室）として育てていきます。
