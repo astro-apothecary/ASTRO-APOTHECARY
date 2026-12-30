@@ -8,7 +8,7 @@ Based in Miyako Island 🌊✨
 日常的にソーラーシステムの教養をたのしく嗜み、自分自身との対話を日常にすることで、心の健康バランスを整える「心のための薬局」です。
 
 - **Official Website:** [ASTRO APOTHECARY](https://astro-apothecary.com)
-- **Themes:** Astrology / Ki-gaku / Calligraphy / Journaling / Soundscape / Boat Retreat
+- **Themes:** Solar System / Astrology / Ki-gaku / Calligraphy / Journaling / Soundscape / Party / Boat Retreat / 
 - **2026 Project:** Miyako Island Night Sky Archive with Seestar 🔭
 
 ### 🧪 What I'm experimenting here
