@@ -9,7 +9,7 @@ Based in Miyako Island 🌊✨
 
 - **Official Website:** [ASTRO APOTHECARY](https://astro-apothecary.com)
 - **Themes:** Solar System / Astrology / Ki-gaku / Calligraphy / Journaling / Soundscape / Party / Boat Retreat / 
-- **2026 Project:** Miyako Island Night Sky Archive with Seestar 🔭
+- **2027 Project:** Miyako Island Night Sky Archive with Seestar 🔭
 
 ### 🧪 What I'm experimenting here
 この場所は、星や自然の視点を取り入れた小さなデジタル処方箋や、思考の実験室（星道研究室）として育てていきます。
@@ -37,7 +37,7 @@ Based in Miyako Island 🌊✨
 <br>
 
 ### 💫 About Cosmic Wellness
-日常的にソーラーシステムの教養をたのしく嗜み、自分自身との対話を日常にすることで、心のエネルギー（50%〜100%）を整える**「心のための薬局」**です。
+日常的にソーラーシステムの教養をたのしく嗜み、自分自身との対話を日常にすることで、心のエネルギーを整える**「心のための薬局」**です。
 
 <table>
   <tr>
@@ -73,7 +73,7 @@ Based in Miyako Island 🌊✨
 
 <br>
 
-### 🔭 2026 Cosmic Archive Project
+### 🔭 2027 Cosmic Archive Project
 - **Equipment:** Smart Telescope **Seestar** & Night Sky Camera
 - **Mission:** 宮古島の夜空・星雲の観測記録と、心の処方箋のデジタルアーカイブ化
 
