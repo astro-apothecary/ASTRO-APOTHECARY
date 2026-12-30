@@ -1,8 +1,3 @@
-<div align="center">
-  <img src="https://squarespace-cdn.com" width="100%" alt="ASTRO APOTHECARY" />
-</div>
-
-<br>
 
 # ASTRO APOTHECARY | 星の薬局 💫
 **Reconnect with yourself. Through the cosmos and nature.**  
