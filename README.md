@@ -1,4 +1,4 @@
-# ASTRO APOTHECARY | 星心の薬局 💫
+# ASTRO APOTHECARY | 星の薬局 💫
 **Reconnect with yourself. Through the cosmos and nature.**  
 Based in Miyako Island 🌊✨
 
